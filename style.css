@@ -1,0 +1,167 @@
+body{
+    background-image: url(./src/bg.jpg);
+    background-size: cover;
+}
+
+
+
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+    font-family: "Roboto", arial;
+    
+}
+
+.navbar{
+    background-color: teal;
+    position: fixed;
+    top:0;
+    left:0;
+    width: 100%;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid #fff;
+    
+    
+}
+.navbar .nav{
+    width: 100%;
+    display: flex;
+    background-color:transparent;
+    align-items: center;
+    justify-content:space-between;
+    
+    
+}
+
+.navbar .nav .menu{
+    display:flex;
+    gap:40px;
+    list-style-type:none;
+    margin-right:13rem;
+    text-transform:capitalize;
+
+    
+}
+.navbar .nav .menu li{
+    position: relative;
+}
+
+.navbar .nav .menu li a{
+    text-decoration:none;
+    color:white;
+    padding: 6px 10px;
+    transition: 0.4s ease-in-out;
+    
+    
+
+
+}
+.navbar .nav .menu .normal a:hover {
+background-color: rgb(0, 61, 61);
+border-radius: 14px;
+}
+.navbar .nav .menu #prestasi #btnprestasi:hover {
+background-color: rgb(0, 61, 61);
+border-radius: 14px;
+}
+
+
+.navbar .nav .namadepan {
+    margin-left: 12rem;
+    font-size: xx-large;
+    text-transform: capitalize;
+    color:#fff;
+    font-weight:600;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 8px;
+}
+
+
+
+
+
+.navbar .nav .namadepan span{
+    padding: 1px 10px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 14px;
+    color: teal;
+    
+}
+
+.navbar .nav .namadepan span:hover ~ a {
+    padding: 1px 10px;
+    background-color: #fff;
+    color:teal;
+    border-radius: 14px;
+}
+
+.navbar .nav .namadepan span:hover{
+    padding: 0;
+    background-color:transparent;
+    border-radius: 14px;
+    color: rgb(255, 255, 255);
+}
+
+
+
+
+.dropdownpres{
+    background-color: teal;
+    position:absolute;
+    list-style-type: none;
+    padding: 1px 22px;
+    top:1.7rem;
+    left:1rem;
+    
+    border-radius:8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    transform: translateY(-20rem);
+    opacity: 0;
+    transition: opacity 1.5s ease,transform 0.6s ease;
+    
+}
+#prestasi:hover .dropdownpres{  
+    transform: translateY(0);
+  opacity: 1;
+}
+
+.dropdownpres:hover{
+    transform: translateY(0);
+  opacity: 1;
+}
+
+
+.dropdownpres li{
+    margin:20px -10px;
+    padding:6px 10px;
+    background-color: transparent;
+    transition: 0.3s ease-in-out;
+}
+.dropdownpres li:hover {
+   background-color: rgb(0, 61, 61);
+   border-radius: 8px;
+   
+}
+
+.ikondd{
+    color: rgb(234, 234, 234);
+    background-color: transparent;
+   transition: 0.3s linear;
+   vertical-align: middle;
+   scale: 1.2;
+   padding: 0 3px;
+   margin-left: 3px;
+}
+.ikondd:hover{
+    transform:rotate(180deg);
+}
+#prestasi:hover .ikondd{
+transform:rotate(180deg);
+}
+#prestas{
+    width: 40%;
+}
